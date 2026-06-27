@@ -1,0 +1,14 @@
+{
+  "name": "branchbroom",
+  "version": "0.1.0",
+  "description": "Sweep up local git branches — classify merged / gone / stale and delete the safe ones, safely.",
+  "type": "module",
+  "bin": { "branchbroom": "bin/branchbroom.mjs" },
+  "files": ["bin"],
+  "keywords": ["git", "branch", "cleanup", "cli", "merged", "prune", "stale"],
+  "license": "MIT",
+  "author": "Ryanda Aldo",
+  "homepage": "https://github.com/ryanda9910/branchbroom",
+  "repository": { "type": "git", "url": "https://github.com/ryanda9910/branchbroom.git" },
+  "engines": { "node": ">=18" }
+}
